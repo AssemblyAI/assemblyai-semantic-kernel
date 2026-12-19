@@ -52,6 +52,7 @@ namespace AssemblyAI.SemanticKernel
             var optionsBuilder = services.AddOptions<AssemblyAIPluginOptions>();
             optionsBuilder.Configure(optionsToConfigure =>
             {
+                optionsToConfigure.PluginName = options.PluginName;
                 optionsToConfigure.ApiKey = options.ApiKey;
                 optionsToConfigure.AllowFileSystemAccess = options.AllowFileSystemAccess;
             });
